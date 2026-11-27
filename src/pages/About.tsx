@@ -97,7 +97,7 @@ export const About: React.FC = () => {
 
               <div style={{ marginTop: '32px', paddingTop: '24px', borderTop: '1px solid rgba(255, 255, 255, 0.1)' }}>
                 <MagneticButton
-                  href="/Het_Kalathiya_Resume.pdf"
+                  href="/Het_Kalathiya_Resume.pdf?v=2"
                   target="_blank"
                   variant="primary"
                 >
