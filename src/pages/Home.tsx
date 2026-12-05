@@ -150,7 +150,7 @@ export const Home: React.FC = () => {
               >
                 {[
                   { label: 'Years Exp.', value: '0' },
-                  { label: 'Projects', value: '2+' },
+                  { label: 'Projects', value: `${PROJECTS_DATA.length}+` },
                   { label: 'Satisfaction', value: '100%' }
                 ].map((stat, idx) => (
                   <div key={idx}>

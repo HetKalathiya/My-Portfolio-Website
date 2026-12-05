@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09070d" />
+      <stop offset="50%" stop-color="#14101c" />
+      <stop offset="100%" stop-color="#06050a" />
+    </linearGradient>
+
+    <radialGradient id="glowAmber" cx="30%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRose" cx="75%" cy="65%" r="45%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="tsCardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.08)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0.02)" />
+    </linearGradient>
+
+    <linearGradient id="tsAccentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="url(#tsBg)" />
+  <circle cx="240" cy="180" r="280" fill="url(#glowAmber)" />
+  <circle cx="600" cy="330" r="260" fill="url(#glowRose)" />
+
+  <!-- Subtle UI Grid -->
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <path d="M 0 50 L 800 50 M 0 100 L 800 100 M 0 150 L 800 150 M 0 200 L 800 200 M 0 250 L 800 250 M 0 300 L 800 300 M 0 350 L 800 350 M 0 400 L 800 400 M 0 450 L 800 450" />
+    <path d="M 100 0 L 100 500 M 200 0 L 200 500 M 300 0 L 300 500 M 400 0 L 400 500 M 500 0 L 500 500 M 600 0 L 600 500 M 700 0 L 700 500" />
+  </g>
+
+  <!-- Browser Window Frame -->
+  <rect x="60" y="50" width="680" height="400" rx="16" fill="url(#tsCardGrad)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+
+  <!-- Window Top Bar -->
+  <path d="M 60 66 A 16 16 0 0 1 76 50 L 724 50 A 16 16 0 0 1 740 66 L 740 95 L 60 95 Z" fill="rgba(255,255,255,0.04)" />
+  <circle cx="90" cy="72" r="5" fill="#ef4444" opacity="0.8" />
+  <circle cx="106" cy="72" r="5" fill="#f59e0b" opacity="0.8" />
+  <circle cx="122" cy="72" r="5" fill="#10b981" opacity="0.8" />
+  <text x="400" y="77" fill="#a1a1aa" font-family="monospace" font-size="12" text-anchor="middle" letter-spacing="1">TRAVEL SMART // BUS BOOKING UI/UX SYSTEM</text>
+
+  <!-- Route Search Bar -->
+  <g transform="translate(88, 114)">
+    <rect x="0" y="0" width="624" height="58" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+    <text x="20" y="22" fill="#71717a" font-family="monospace" font-size="9" letter-spacing="1">FROM</text>
+    <text x="20" y="42" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Surat</text>
+
+    <line x1="160" y1="12" x2="160" y2="46" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+    <circle cx="160" cy="29" r="11" fill="rgba(244,63,94,0.16)" stroke="#f43f5e" stroke-width="1" />
+    <path d="M 155 29 L 165 29 M 162 26 L 165 29 L 162 32" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" />
+
+    <text x="190" y="22" fill="#71717a" font-family="monospace" font-size="9" letter-spacing="1">TO</text>
+    <text x="190" y="42" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">Ahmedabad</text>
+
+    <line x1="345" y1="12" x2="345" y2="46" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+    <text x="365" y="22" fill="#71717a" font-family="monospace" font-size="9" letter-spacing="1">DEPARTURE</text>
+    <text x="365" y="42" fill="#e4e4e7" font-family="monospace" font-size="13" font-weight="600">06 DEC 2026</text>
+
+    <rect x="496" y="11" width="114" height="36" rx="8" fill="url(#tsAccentGrad)" />
+    <text x="553" y="34" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">SEARCH BUSES</text>
+  </g>
+
+  <!-- Left Panel: Bus Route Cards -->
+  <g transform="translate(88, 192)">
+    <!-- Active Bus Card 1 -->
+    <rect x="0" y="0" width="356" height="106" rx="12" fill="rgba(244, 63, 94, 0.08)" stroke="rgba(244, 63, 94, 0.35)" stroke-width="1.2" />
+    <text x="18" y="26" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Volvo Multi-Axle A/C Sleeper</text>
+    <rect x="268" y="12" width="70" height="20" rx="10" fill="rgba(16, 185, 129, 0.16)" stroke="rgba(16, 185, 129, 0.4)" stroke-width="1" />
+    <text x="303" y="26" fill="#34d399" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle">4.8 ★</text>
+
+    <text x="18" y="56" fill="#e4e4e7" font-family="monospace" font-size="15" font-weight="700">22:30</text>
+    <path d="M 76 51 L 166 51" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="121" y="45" fill="#94a3b8" font-family="monospace" font-size="9" text-anchor="middle">05h 15m</text>
+    <text x="178" y="56" fill="#e4e4e7" font-family="monospace" font-size="15" font-weight="700">03:45</text>
+
+    <text x="18" y="86" fill="#a1a1aa" font-family="sans-serif" font-size="11">14 Seats Left • Live Tracking</text>
+    <text x="338" y="86" fill="#fbbf24" font-family="monospace" font-size="15" font-weight="800" text-anchor="end">₹650</text>
+
+    <!-- Bus Card 2 -->
+    <rect x="0" y="122" width="356" height="106" rx="12" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1" />
+    <text x="18" y="148" fill="#e4e4e7" font-family="sans-serif" font-size="13" font-weight="700">Express AC Seater (2+2)</text>
+    <rect x="268" y="134" width="70" height="20" rx="10" fill="rgba(255, 255, 255, 0.06)" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1" />
+    <text x="303" y="148" fill="#a1a1aa" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle">4.5 ★</text>
+
+    <text x="18" y="178" fill="#e4e4e7" font-family="monospace" font-size="15" font-weight="700">23:15</text>
+    <path d="M 76 173 L 166 173" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="121" y="167" fill="#71717a" font-family="monospace" font-size="9" text-anchor="middle">05h 45m</text>
+    <text x="178" y="178" fill="#e4e4e7" font-family="monospace" font-size="15" font-weight="700">05:00</text>
+
+    <text x="18" y="208" fill="#71717a" font-family="sans-serif" font-size="11">22 Seats Left • Wi-Fi &amp; Charging</text>
+    <text x="338" y="208" fill="#ffffff" font-family="monospace" font-size="15" font-weight="700" text-anchor="end">₹480</text>
+  </g>
+
+  <!-- Right Panel: Interactive Seat Map & Summary -->
+  <g transform="translate(464, 192)">
+    <rect x="0" y="0" width="248" height="228" rx="12" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.12)" stroke-width="1" />
+    <text x="18" y="26" fill="#94a3b8" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1">SEAT SELECTION // LOWER DECK</text>
+
+    <!-- Seat Grid -->
+    <g transform="translate(24, 46)">
+      <!-- Row 1 -->
+      <rect x="0" y="0" width="38" height="22" rx="5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+      <rect x="48" y="0" width="38" height="22" rx="5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+      <rect x="116" y="0" width="38" height="22" rx="5" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.3)" />
+      <rect x="164" y="0" width="38" height="22" rx="5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+
+      <!-- Row 2 (Selected Seats Highlighted) -->
+      <rect x="0" y="34" width="38" height="22" rx="5" fill="rgba(244,63,94,0.25)" stroke="#f43f5e" stroke-width="1.5" />
+      <rect x="48" y="34" width="38" height="22" rx="5" fill="rgba(244,63,94,0.25)" stroke="#f43f5e" stroke-width="1.5" />
+      <rect x="116" y="34" width="38" height="22" rx="5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+      <rect x="164" y="34" width="38" height="22" rx="5" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.3)" />
+
+      <!-- Row 3 -->
+      <rect x="0" y="68" width="38" height="22" rx="5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+      <rect x="48" y="68" width="38" height="22" rx="5" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.3)" />
+      <rect x="116" y="68" width="38" height="22" rx="5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+      <rect x="164" y="68" width="38" height="22" rx="5" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" />
+    </g>
+
+    <!-- Booking Footer CTA -->
+    <line x1="18" y1="158" x2="230" y2="158" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <text x="18" y="178" fill="#a1a1aa" font-family="monospace" font-size="10">SEATS: L3, L4</text>
+    <text x="230" y="178" fill="#ffffff" font-family="monospace" font-size="12" font-weight="700" text-anchor="end">₹1,300</text>
+    <rect x="18" y="188" width="212" height="28" rx="7" fill="url(#tsAccentGrad)" />
+    <text x="124" y="206" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">PROCEED TO BOOK</text>
+  </g>
+</svg>

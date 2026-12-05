@@ -69,5 +69,32 @@ export const PROJECTS_DATA: Project[] = [
     liveUrl: '',
     featured: true,
     year: '2025'
+  },
+  {
+    id: 'travel-smart',
+    title: 'Travel Smart',
+    subtitle: 'Bus Ticket Booking Web App & UI/UX Experience',
+    category: 'UI/UX',
+    description:
+      'Designed the UI/UX and frontend experience for a redBus-style bus ticket booking web application focused on intuitive route discovery and effortless booking navigation.',
+    longDescription:
+      'Travel Smart is a frontend UI/UX design and web application project modeled after modern intercity bus booking platforms like redBus. Crafted with an emphasis on visual clarity, intuitive information hierarchy, and frictionless navigation, it streamlines the entire traveler journey—from route search and schedule comparison to interactive seat selection and booking confirmation across desktop and mobile viewports.',
+    techStack: ['React', 'JavaScript', 'TailwindCSS', 'Figma', 'HTML5', 'CSS3'],
+    features: [
+      'redBus-Style Homepage & Route Search Interface',
+      'User-Friendly Bus Schedule Discovery & Filtering',
+      'Interactive Seat Selection & Fare Summary UI',
+      'Responsive Mobile-First Layout & Navigation',
+      'Clean Component Hierarchy & Booking Flow'
+    ],
+    metrics: [
+      { label: 'Focus', value: 'UI/UX & Frontend' },
+      { label: 'Layout', value: '100% Responsive' }
+    ],
+    image: '/travel_smart.svg',
+    githubUrl: 'https://github.com/HetKalathiya/Travel-Smart',
+    liveUrl: '',
+    featured: true,
+    year: '2026'
   }
 ];
